@@ -1,0 +1,44 @@
+:root {
+  /* Default Theme (Dark/Standard) */
+  --bg-color: #0d1117;
+  --text-color: #c9d1d9;
+  --prompt-color: #58a6ff;
+  --link-color: #58a6ff;
+  --error-color: #f85149;
+  --success-color: #3fb950;
+  --command-color: #c9d1d9;
+  --highlight-color: #8b949e;
+}
+
+[data-theme='matrix'] {
+  --bg-color: #0d0208;
+  --text-color: #00ff41;
+  --prompt-color: #008f11;
+  --link-color: #00ff41;
+  --error-color: #ff0000;
+  --success-color: #00ff41;
+  --command-color: #003b00;
+  --highlight-color: #008f11;
+}
+
+[data-theme='hacker'] {
+  --bg-color: #000000;
+  --text-color: #0f0;
+  --prompt-color: #0f0;
+  --link-color: #0f0;
+  --error-color: #f00;
+  --success-color: #0f0;
+  --command-color: #0f0;
+  --highlight-color: #0f0;
+}
+
+[data-theme='dracula'] {
+  --bg-color: #282a36;
+  --text-color: #f8f8f2;
+  --prompt-color: #bd93f9;
+  --link-color: #8be9fd;
+  --error-color: #ff5555;
+  --success-color: #50fa7b;
+  --command-color: #ff79c6;
+  --highlight-color: #6272a4;
+}
